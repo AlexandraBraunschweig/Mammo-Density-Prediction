@@ -1,0 +1,8 @@
+attribute,n,classes,balanced_accuracy,chance,lift_over_chance
+view (CC / MLO),5865,2,0.9335,0.5,0.4335
+density (the training target),5865,4,0.6819,0.25,0.4319
+scanner id,5839,5,0.5965,0.2,0.3965
+implant,5865,2,0.8372,0.5,0.3372
+age group,5860,5,0.3107,0.2,0.1107
+laterality (L / R),5865,2,0.5008,0.5,0.0008
+cancer,5865,2,0.5,0.5,0.0

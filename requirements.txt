@@ -1,0 +1,26 @@
+# Training and the original notebook
+torch
+torchvision
+pytorch-lightning
+lightning
+torchmetrics
+torchsampler
+stocaching
+tensorboard
+
+# Data handling and analysis
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python
+
+# Plotting
+matplotlib
+seaborn
+plotly
+
+# Notebook widgets
+ipywidgets
+anywidget

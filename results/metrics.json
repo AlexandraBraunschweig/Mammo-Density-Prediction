@@ -1,0 +1,236 @@
+{
+  "aggregation": {
+    "accuracy_gain_points": 2.98,
+    "cc_vs_mlo_agreement_%": 82.9,
+    "cc_vs_mlo_n": 1427,
+    "cc_vs_mlo_within_one_%": 99.93,
+    "exam_accuracy": 0.7435,
+    "exam_macro_auc": 0.9353,
+    "exam_qwk": 0.7913,
+    "image_accuracy": 0.7137,
+    "image_qwk": 0.7719,
+    "left_vs_right_agreement_%": 84.77,
+    "left_vs_right_n": 1162,
+    "left_vs_right_within_one_%": 100.0
+  },
+  "dataset": {
+    "age_density_spearman_rho": -0.264407,
+    "breasts_with_consistent_label_%": 100.0,
+    "cancer_events": 254,
+    "cancer_fisher_p": 1.0,
+    "cancer_odds_ratio_ci": [
+      0.779197,
+      1.282303
+    ],
+    "cancer_odds_ratio_dense_vs_fatty": 0.999583,
+    "cancer_rate_%": 2.249,
+    "class_share_%": {
+      "A": 10.53,
+      "B": 42.94,
+      "C": 41.32,
+      "D": 5.22
+    },
+    "dense_share_max": 0.758621,
+    "dense_share_min": 0.395921,
+    "dominant_scanner": 49,
+    "dominant_scanner_share_%": 79.7,
+    "implant_rate_%": 4.96,
+    "median_age": 57.0,
+    "min_detectable_odds_ratio_80pct_power": 1.427643,
+    "n_breasts": 11618,
+    "n_exams": 5809,
+    "n_images": 29437,
+    "n_scanners": 7,
+    "n_studies": 5809,
+    "n_test_scanners": 6,
+    "n_test_scanners_unseen_in_training": 0,
+    "studies_with_consistent_label_%": 100.0,
+    "unit_of_analysis": "age/density per exam, cancer per breast"
+  },
+  "embeddings": {
+    "checkpoint_roundtrip": {
+      "argmax_agreement": 1.0,
+      "max_prob_diff": 1e-06,
+      "verified": 1
+    },
+    "dimensions": 2048,
+    "knn15_accuracy": 0.760273,
+    "knn15_balanced_accuracy": 0.684052,
+    "knn15_within_one": 0.998465,
+    "pca_components": 64,
+    "pca_explained_variance": 0.7767,
+    "probes": [
+      {
+        "attribute": "view (CC / MLO)",
+        "balanced_accuracy": 0.9335,
+        "chance": 0.5,
+        "classes": 2,
+        "lift_over_chance": 0.4335,
+        "n": 5865
+      },
+      {
+        "attribute": "density (the training target)",
+        "balanced_accuracy": 0.6819,
+        "chance": 0.25,
+        "classes": 4,
+        "lift_over_chance": 0.4319,
+        "n": 5865
+      },
+      {
+        "attribute": "scanner id",
+        "balanced_accuracy": 0.5965,
+        "chance": 0.2,
+        "classes": 5,
+        "lift_over_chance": 0.3965,
+        "n": 5839
+      },
+      {
+        "attribute": "implant",
+        "balanced_accuracy": 0.8372,
+        "chance": 0.5,
+        "classes": 2,
+        "lift_over_chance": 0.3372,
+        "n": 5865
+      },
+      {
+        "attribute": "age group",
+        "balanced_accuracy": 0.3107,
+        "chance": 0.2,
+        "classes": 5,
+        "lift_over_chance": 0.1107,
+        "n": 5860
+      },
+      {
+        "attribute": "laterality (L / R)",
+        "balanced_accuracy": 0.5008,
+        "chance": 0.5,
+        "classes": 2,
+        "lift_over_chance": 0.0008,
+        "n": 5865
+      },
+      {
+        "attribute": "cancer",
+        "balanced_accuracy": 0.5,
+        "chance": 0.5,
+        "classes": 2,
+        "lift_over_chance": 0.0,
+        "n": 5865
+      }
+    ],
+    "silhouette_density": -0.006653,
+    "silhouette_scanner": 0.008628,
+    "silhouette_view": 0.012842
+  },
+  "error_analysis": {
+    "gross_errors": 19,
+    "gross_errors_with_implant": 11,
+    "implant_enrichment_in_gross_errors": 11.8,
+    "implant_share_of_test_%": 4.89
+  },
+  "performance": {
+    "accuracy": 0.713725,
+    "accuracy_at_50pct_coverage": 80.97,
+    "balanced_accuracy": 0.744132,
+    "ece_after": 0.044116,
+    "ece_before": 0.021113,
+    "errors_one_grade_off": 1660.0,
+    "errors_two_or_more_grades_off": 19.0,
+    "macro_auc": 0.919141,
+    "mean_absolute_error": 0.289855,
+    "n": 5865,
+    "per_class": [
+      {
+        "auc_ovr": 0.9448,
+        "density": "A",
+        "f1": 0.6328,
+        "precision": 0.5177,
+        "recall": 0.8137,
+        "support": 628
+      },
+      {
+        "auc_ovr": 0.8559,
+        "density": "B",
+        "f1": 0.7197,
+        "precision": 0.7661,
+        "recall": 0.6786,
+        "support": 2548
+      },
+      {
+        "auc_ovr": 0.9062,
+        "density": "C",
+        "f1": 0.7574,
+        "precision": 0.8015,
+        "recall": 0.7179,
+        "support": 2368
+      },
+      {
+        "auc_ovr": 0.9696,
+        "density": "D",
+        "f1": 0.5993,
+        "precision": 0.492,
+        "recall": 0.7664,
+        "support": 321
+      }
+    ],
+    "quadratic_weighted_kappa": 0.771902,
+    "share_of_errors_adjacent_%": 98.87,
+    "temperature": 0.830111,
+    "within_one_accuracy": 0.99676
+  },
+  "pixel_baseline": {
+    "accuracy_gap_points": 14.22,
+    "baseline": {
+      "accuracy": 0.571526,
+      "balanced_accuracy": 0.629774,
+      "macro_auc": 0.848261,
+      "mean_absolute_error": 0.468713,
+      "n": 5865,
+      "quadratic_weighted_kappa": 0.62724,
+      "within_one_accuracy": 0.961466
+    },
+    "cnn": {
+      "accuracy": 0.713725,
+      "balanced_accuracy": 0.744132,
+      "macro_auc": 0.919141,
+      "mean_absolute_error": 0.289855,
+      "n": 5865,
+      "quadratic_weighted_kappa": 0.771902,
+      "within_one_accuracy": 0.99676
+    },
+    "n_features": 14,
+    "percent_density_spearman": 0.0905,
+    "qwk_gap": 0.1447,
+    "top_feature": "p50"
+  },
+  "subgroups": {
+    "best_scanner": "#210",
+    "best_scanner_bacc": 0.8138,
+    "gross_error_ratio_implant_vs_not": 26.7,
+    "implant_error_profile": {
+      "With implants": {
+        "gross_error_share": 0.038328,
+        "mae": 0.491289,
+        "signed_bias": -0.003484
+      },
+      "Without implants": {
+        "gross_error_share": 0.001434,
+        "mae": 0.279491,
+        "signed_bias": -0.044281
+      }
+    },
+    "metric": "balanced accuracy, image level",
+    "min_subgroup_size": 100,
+    "n_subgroups_significantly_different": 2,
+    "n_subgroups_tested": 18,
+    "overall": 0.744132,
+    "overall_ci": [
+      0.727296,
+      0.759894
+    ],
+    "scanner_gap_points": 15.56,
+    "scanner_intervals_overlap": 0,
+    "spread_points": 27.55,
+    "worst_scanner": "#93",
+    "worst_scanner_bacc": 0.6582
+  }
+}

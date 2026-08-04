@@ -1,0 +1,10 @@
+level,pooling,units,accuracy,within_one_accuracy,mean_absolute_error,quadratic_weighted_kappa,balanced_accuracy,macro_auc
+image,-,5865,0.7137,0.9968,0.2899,0.7719,0.7441,0.9191
+breast,mean,2324,0.7358,0.9991,0.2655,0.7881,0.7644,0.9282
+breast,median,2324,0.7354,0.9991,0.2659,0.7869,0.7632,0.9278
+breast,geometric mean,2324,0.7367,0.9991,0.2646,0.788,0.7649,0.9289
+breast,most confident view,2324,0.7263,0.9987,0.2754,0.7819,0.758,0.9242
+exam,mean,1162,0.7435,0.9991,0.2582,0.7913,0.7689,0.9353
+exam,median,1162,0.747,0.9991,0.2539,0.7964,0.7675,0.9352
+exam,geometric mean,1162,0.7461,0.9991,0.2556,0.7916,0.7704,0.9361
+exam,most confident view,1162,0.7324,0.9983,0.2702,0.7842,0.7692,0.9247

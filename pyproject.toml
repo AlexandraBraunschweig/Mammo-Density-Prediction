@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mammo-density"
+version = "0.2.0"
+description = "BI-RADS breast density grading from screening mammograms, with an analysis suite"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Alexandra von Braunschweig" }]
+keywords = ["medical-imaging", "mammography", "breast-density", "pytorch", "birads"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+# The analysis layer only needs the scientific stack; torch is an extra so that the
+# figures and tables can be reproduced on a machine without a deep-learning install.
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "scikit-image",
+    "opencv-python",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch",
+    "torchvision",
+    "pytorch-lightning",
+    "torchmetrics",
+    "torchsampler",
+    "stocaching",
+    "tensorboard",
+]
+dev = ["pytest", "pytest-cov", "ruff"]
+
+[project.scripts]
+mammo = "mammo.cli:main"
+
+[project.urls]
+Repository = "https://github.com/AlexandraBraunschweig/Mammo-Density-Prediction"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 96
+src = ["src", "analysis", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# B905: zip(strict=) - every zip here is over sequences built to the same length,
+# and spelling it out on ~20 call sites costs more than it catches.
+ignore = ["E501", "B905"]

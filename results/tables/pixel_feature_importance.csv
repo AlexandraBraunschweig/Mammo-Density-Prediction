@@ -1,0 +1,15 @@
+feature,importance_mean,importance_std
+p50,0.04397,0.00361
+p25,0.0435,0.00443
+percent_density_mean_plus_half_sd,0.03473,0.0029
+percent_density_otsu,0.02268,0.00206
+breast_area_fraction,0.01976,0.00435
+kurtosis_intensity,0.01526,0.00239
+std_intensity,0.01117,0.00182
+contrast_p90_p10,0.01084,0.00346
+p75,0.00513,0.00249
+skew_intensity,0.00471,0.00301
+p90,0.00471,0.00225
+otsu_threshold,-0.0007,0.00301
+p10,-0.0059,0.00271
+mean_intensity,-0.0104,0.00145
